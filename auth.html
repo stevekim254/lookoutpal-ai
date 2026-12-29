@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Create account' if mode == 'signup' else 'Sign in' }} — VendorShield AI{% endblock %}
+{% block content %}
+<section class="auth-wrap">
+  <div class="auth-aside"><div class="eyebrow">PAYMENT CONFIDENCE STARTS HERE</div><h1>{{ 'Set up your workspace.' if mode == 'signup' else 'Welcome back.' }}</h1><p>{{ 'Keep supplier details, invoice checks and verification records in one place.' if mode == 'signup' else 'Sign in to review your supplier and invoice risk checks.' }}</p><div class="auth-aside-card"><span class="big-check">✓</span><div><b>Check before you pay</b><small>Compare new payment instructions against supplier records you trust.</small></div></div><div class="auth-aside-card"><span class="big-check">⌁</span><div><b>Keep an audit trail</b><small>Record what you reviewed and how your team resolved it.</small></div></div></div>
+  <div class="auth-card"><div class="auth-card-head"><span class="eyebrow">{{ 'CREATE YOUR ACCOUNT' if mode == 'signup' else 'ACCOUNT ACCESS' }}</span><h2>{{ 'Start your free trial' if mode == 'signup' else 'Sign in to VendorShield' }}</h2><p>{{ 'No payment details required to create your trial workspace.' if mode == 'signup' else 'Use the email and password linked to your workspace.' }}</p></div>
+    {% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+    <form method="post" action="{{ '/signup' if mode == 'signup' else '/login' }}" class="form-stack">
+      <input type="hidden" name="csrf_token" value="{{ csrf }}">
+      {% if mode == 'signup' %}<label>Full name<input name="full_name" required maxlength="120" autocomplete="name" placeholder="Your name"></label><label>Workspace name<input name="workspace_name" maxlength="160" placeholder="Your company or firm"></label><label>How will you use VendorShield?<select name="account_type"><option value="business">Protect my own business</option><option value="accountant">Manage multiple client businesses (accounting firm)</option></select></label>{% endif %}
+      <label>Email address<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@company.com"></label>
+      <label>Password<input type="password" name="password" required minlength="10" maxlength="128" autocomplete="{{ 'new-password' if mode == 'signup' else 'current-password' }}" placeholder="{{ 'At least 10 characters' if mode == 'signup' else 'Your password' }}"></label>
+      <button class="button button-full" type="submit">{{ 'Create workspace' if mode == 'signup' else 'Sign in' }} <span>→</span></button>
+    </form>
+    <div class="auth-switch">{{ 'Already have an account?' if mode == 'signup' else 'New to VendorShield?' }} <a href="{{ '/login' if mode == 'signup' else '/signup' }}">{{ 'Sign in' if mode == 'signup' else 'Create an account' }}</a></div>
+  </div>
+</section>
+{% endblock %}

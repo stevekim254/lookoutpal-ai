@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}VendorShield AI — Catch suspicious supplier payment changes{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse-dot"></span> PAYMENT PROTECTION FOR SMALL BUSINESS</div>
+    <h1>Before money moves,<br><em>check who gets paid.</em></h1>
+    <p class="hero-lede">VendorShield helps small businesses spot suspicious supplier invoices, unexpected bank-detail changes and duplicate payment requests before money leaves the account.</p>
+    <div class="hero-actions"><a class="button" href="/signup">Start your 14-day free trial <span>→</span></a><a class="text-link" href="#how-it-works">See how it works</a></div>
+    <div class="hero-proof"><div class="proof-avatars"><span>✓</span><span>✓</span><span>✓</span></div><span>Built for owners, finance teams and bookkeepers</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="glow"></div>
+    <div class="dashboard-preview">
+      <div class="preview-top"><div><span class="tiny-label">WORKSPACE OVERVIEW</span><h3>Payment risk monitor</h3></div><span class="live-pill">● LIVE VIEW</span></div>
+      <div class="preview-stats"><div><small>Checks run</small><strong>128</strong><span class="positive">+18 this week</span></div><div><small>Needs attention</small><strong class="orange-number">06</strong><span>Review before paying</span></div></div>
+      <div class="preview-row"><div class="preview-icon danger-icon">!</div><div class="preview-detail"><strong>Bank details changed</strong><small>Northstar Supplies · INV-2084</small></div><span class="risk-pill high">HIGH</span></div>
+      <div class="preview-row"><div class="preview-icon warning-icon">↗</div><div class="preview-detail"><strong>Sender domain differs</strong><small>Brightline Logistics · INV-1190</small></div><span class="risk-pill medium">MEDIUM</span></div>
+      <div class="preview-row"><div class="preview-icon safe-icon">✓</div><div class="preview-detail"><strong>No configured rule triggered</strong><small>Atlas Office Co. · INV-3301</small></div><span class="risk-pill low">LOW</span></div>
+      <div class="preview-foot"><span>Illustrative dashboard data</span><span>View all checks ↗</span></div>
+    </div>
+    <div class="floating-note"><span class="float-shield">盾</span><div><strong>Verify first. Pay second.</strong><small>Keep your supplier records current.</small></div></div>
+  </div>
+</section>
+<section class="trust-strip"><span>MADE FOR EVERYDAY FINANCE WORKFLOWS</span><div><b>SMALL BUSINESS</b><b>BOOKKEEPERS</b><b>ACCOUNTING FIRMS</b><b>INTERNATIONAL TRADE</b></div></section>
+<section class="section" id="how-it-works">
+  <div class="section-heading"><div class="eyebrow">HOW IT WORKS</div><h2>One extra check can stop<br>an expensive mistake.</h2><p>Keep the workflow simple: add your trusted supplier details, check the invoice and independently verify anything unusual.</p></div>
+  <div class="steps-grid">
+    <article class="step-card"><div class="step-index">01</div><div class="step-icon">＋</div><h3>Build a trusted supplier list</h3><p>Record supplier contacts, beneficiary names, banks and encrypted reference account numbers.</p></article>
+    <article class="step-card"><div class="step-index">02</div><div class="step-icon">⌕</div><h3>Check the payment request</h3><p>Upload a PDF or document, or enter details manually. Compare the request against saved records.</p></article>
+    <article class="step-card"><div class="step-index">03</div><div class="step-icon">✓</div><h3>Review, verify and record</h3><p>See why a check was flagged, contact the supplier through a trusted channel and keep an audit trail.</p></article>
+  </div>
+</section>
+<section class="feature-band">
+  <div><div class="eyebrow">BUILT FOR PRACTICAL PROTECTION</div><h2>Know what changed.<br>Know what to verify.</h2><p>VendorShield looks for configured warning signs such as supplier mismatches, unexpected bank-account changes, sender-domain differences and duplicate invoice numbers.</p><a class="button button-light" href="/signup">Create your workspace →</a></div>
+  <div class="feature-list"><div><span>01</span><div><b>Supplier change checks</b><small>Compare payment information against your saved reference details.</small></div></div><div><span>02</span><div><b>Multi-client dashboard</b><small>Give accounting firms a central view of separate client businesses.</small></div></div><div><span>03</span><div><b>Audit-ready records</b><small>Track check outcomes and export CSV reports when needed.</small></div></div></div>
+</section>
+<section class="section pricing-section" id="pricing">
+  <div class="section-heading"><div class="eyebrow">SIMPLE MONTHLY PLANS</div><h2>Protection that can grow<br>with your business.</h2><p>Start with a 14-day trial. Connect Stripe to activate recurring subscriptions.</p></div>
+  <div class="pricing-grid">
+    <article class="price-card"><h3>Starter</h3><div class="price">$19<span>/mo</span></div><p>For a single small business.</p><ul><li>1 business</li><li>3 users</li><li>100 checks/month</li><li>Supplier directory and alerts</li></ul><a class="button button-outline" href="/signup">Start free trial</a></article>
+    <article class="price-card featured-price"><div class="popular-tag">MOST POPULAR</div><h3>Business</h3><div class="price">$49<span>/mo</span></div><p>For a growing finance team.</p><ul><li>1 business</li><li>10 users</li><li>500 checks/month</li><li>Verification workflows and reports</li></ul><a class="button" href="/signup">Start free trial</a></article>
+    <article class="price-card"><h3>Accounting / Agency</h3><div class="price">$99<span>/mo</span></div><p>For bookkeepers and accounting firms.</p><ul><li>Up to 10 client businesses</li><li>20 users</li><li>2,000 checks/month</li><li>Multi-client dashboard</li></ul><a class="button button-outline" href="/signup">Start free trial</a></article>
+  </div>
+  <p class="pricing-note">Illustrative plan limits. Payment processing and AI-provider usage may incur additional costs. Enterprise plans are available by arrangement.</p>
+</section>
+<section class="closing-cta"><div><div class="eyebrow">BUILD A BETTER PAYMENT ROUTINE</div><h2>Make supplier verification<br>part of your process.</h2><p>Start a workspace and test the core workflow with your team.</p></div><a class="button" href="/signup">Get started for free →</a></section>
+{% endblock %}
